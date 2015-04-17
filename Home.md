@@ -16,13 +16,3 @@
 ### Is it production quality?
 
 - Not yet. As of writing this, I've only used it against a few demo endpoints. If you decide to try it out anyway, your feedback is welcome :)
-
-***
-
-### Topics
-- [Installation](install)
-- [Connecting to a service](connect-reflection)
-- [Creating a data model manually](connect-models)
-- [Querying](querying)
-- [Inserting data](entity-insert)
-- [Updating data](entity-update)
