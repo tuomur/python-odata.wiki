@@ -15,4 +15,4 @@
 
 ### Is it production quality?
 
-- Not yet. As of writing this, I've only used it against a few demo endpoints. If you decide to try it out anyway, your feedback is welcome :)
+- Yes. I've used this code in production for some time now. Querying isn't implemented as well as I'd like but creating new entities and updating existing ones works just fine.
