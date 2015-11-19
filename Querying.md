@@ -22,29 +22,29 @@ The amount of results can be set with `limit`.
 
 ```python
 items_per_page = 5
-query.limit = items_per_page
+query = query.limit(items_per_page)
 ```
 
 Likewise, the offset can be set with `offset`.
 
 ```python
 pagenum = 3
-query.offset = pagenum * items_per_page
+query = query.offset(pagenum * items_per_page)
 ```
 
 ## Adding filters
 
 ```python
-query.filter(Product.name == 'Kettle, Black')
+query = query.filter(Product.name == 'Kettle, Black')
 
 date_limit = datetime.datetime(2009, 1, 1)
-query.filter(Product.modified_date > date_limit)
+query = query.filter(Product.modified_date > date_limit)
 ```
 
 ## Ordering
 
 ```python
-query.order_by(Product.id.desc())
+query = query.order_by(Product.id.desc())
 ```
 
 ## Expanding Navigation properties
@@ -62,7 +62,7 @@ ProductPart.product = NavigationProperty('Product', Product, foreign_key='Produc
 
 ```python
 query = Service.query(Product)
-query.expand(Product.parts)
+query = query.expand(Product.parts)
 
 for product in query:
     # Accessing parts does not trigger extra queries now
@@ -75,7 +75,7 @@ for product in query:
 The query object can return raw values when requested with `select()`.
 
 ```python
->>> query.select(Product.id, Product.name)
+>>> query = query.select(Product.id, Product.name)
 >>> query.first()
 {'ProductID': 1, 'ProductName': 'Kettle, Black'}
 ```
