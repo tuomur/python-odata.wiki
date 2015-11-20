@@ -45,7 +45,7 @@ use the _Product_ class to create new objects or query existing ones:
 
 ```python
 query = Service.query(Product)
-query.filter(Product.name.startswith('Kettle'))
+query = query.filter(Product.name.startswith('Kettle'))
 for product in query:
     print(product.name, product.is_product_available())
 ```
